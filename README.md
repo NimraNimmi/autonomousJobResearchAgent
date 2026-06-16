@@ -266,5 +266,3 @@ DELAY_BETWEEN_REQUESTS_SECONDS=2
 - **ATS paywalls**: Some ATS platforms (Workday enterprise, some Taleo instances) block scrapers. The pipeline logs failures and continues.
 - **Salary data**: Only extracted when explicitly shown on the job page (many companies hide this).
 - **Hiring manager contact**: Only found when publicly listed on the page — not inferred.
-#   a u t o n o m o u s J o b R e s e a r c h A g e n t  
- 

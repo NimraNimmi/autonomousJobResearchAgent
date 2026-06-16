@@ -1,0 +1,35 @@
+# ═══════════════════════════════════════════
+# FREE VERSION — Zero paid API keys required
+# ═══════════════════════════════════════════
+
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+
+# LangGraph / LangChain (free to use, you bring your own model)
+langchain==0.3.7
+langchain-community==0.3.7
+langgraph==0.2.45
+
+# FREE LLM options (pick any):
+groq==0.11.0                    # Groq free tier — Llama 3.3 70B (FASTEST)
+huggingface-hub==0.26.2         # HuggingFace Inference API (free tier)
+ollama==0.3.3                   # Local Ollama models (completely offline)
+
+# Web / Scraping
+playwright==1.48.0
+beautifulsoup4==4.12.3
+lxml==5.3.0
+httpx==0.27.2
+duckduckgo-search==6.3.7        # Free DuckDuckGo search, no API key
+
+# Data / Excel
+pandas==2.2.3
+openpyxl==3.1.5
+
+# Utilities
+pydantic==2.9.2
+pydantic-settings==2.6.0
+python-dotenv==1.0.1
+aiofiles==24.1.0
+tenacity==9.0.0
+loguru==0.7.2

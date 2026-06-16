@@ -1,0 +1,318 @@
+2026-06-12 12:56:00 | INFO    | services.logger:26 | Logger ready → logs\research.log
+2026-06-12 12:56:02 | INFO    | services.logger:26 | Logger ready → logs\research.log
+2026-06-12 12:56:16 | INFO    | services.logger:26 | Logger ready → logs\research.log
+2026-06-12 12:56:16 | WARNING | services.llm_service:44 | Unknown provider 'openai', defaulting to groq
+2026-06-12 12:56:17 | INFO    | services.llm_service:53 | ✅ LLM: Groq FREE tier / llama-3.3-70b-versatile
+2026-06-12 12:56:21 | INFO    | main:40 | Starting Autonomous Job Research Agent API...
+2026-06-12 12:57:18 | INFO    | services.logger:26 | Logger ready → logs\research.log
+2026-06-12 12:57:18 | WARNING | services.llm_service:44 | Unknown provider 'openai', defaulting to groq
+2026-06-12 12:57:19 | INFO    | services.llm_service:53 | ✅ LLM: Groq FREE tier / llama-3.3-70b-versatile
+2026-06-12 12:57:20 | INFO    | main:40 | Starting Autonomous Job Research Agent API...
+2026-06-12 18:25:08 | INFO    | services.logger:26 | Logger ready → logs\research.log
+2026-06-12 18:25:08 | WARNING | services.llm_service:44 | Unknown provider 'openai', defaulting to groq
+2026-06-12 18:25:09 | INFO    | services.llm_service:53 | ✅ LLM: Groq FREE tier / llama-3.3-70b-versatile
+2026-06-12 18:25:11 | INFO    | main:47 | Starting Autonomous Job Research Agent API...
+2026-06-12 18:25:16 | INFO    | scrapers.playwright_scraper:55 | Playwright browser started
+2026-06-12 18:25:16 | INFO    | main:49 | Playwright browser ready
+2026-06-13 15:28:42 | INFO    | services.llm_service:53 | ✅ LLM: Groq FREE tier / llama-3.3-70b-versatile
+2026-06-13 15:28:44 | INFO    | agents.pipeline:149 | =======================================================
+2026-06-13 15:28:44 | INFO    | agents.pipeline:150 | AUTONOMOUS JOB RESEARCH AGENT — FREE VERSION
+2026-06-13 15:28:44 | INFO    | agents.pipeline:151 | Query: Find AI startups hiring Backend Engineers
+2026-06-13 15:28:44 | INFO    | agents.pipeline:152 | =======================================================
+2026-06-13 15:28:45 | INFO    | scrapers.playwright_scraper:55 | Playwright browser started
+2026-06-13 15:28:45 | INFO    | agents.pipeline:24 | ━━━ [1/6] SEARCH ━━━ 'Find AI startups hiring Backend Engineers'
+2026-06-13 15:28:45 | INFO    | search.web_search:47 | Free search: 'Find AI startups hiring Backend Engineers'
+2026-06-13 15:28:46 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://links.duckduckgo.com/d.js?q=Find+AI+startups+hiring+Backend+Engineers&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-277266576973986004634998816122371448190&bing_market=wt-WT&ex=-1 202 Ratelimit
+2026-06-13 15:28:48 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://links.duckduckgo.com/d.js?q=Find+AI+startups+hiring+Backend+Engineers+site%3Alinkedin.com%2Fjobs&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-27862503763644405557294024835453687667&bing_market=wt-WT&ex=-1 202 Ratelimit
+2026-06-13 15:28:49 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://links.duckduckgo.com/d.js?q=Find+AI+startups+hiring+Backend+Engineers+site%3Agreenhouse.io+OR+site%3Alever.co&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-119440386715909491682081802676803935439&bing_market=wt-WT&ex=-1 202 Ratelimit
+2026-06-13 15:28:49 | DEBUG   | search.web_search:236 | WeWorkRemotely error: [Errno 11002] getaddrinfo failed
+2026-06-13 15:28:51 | DEBUG   | search.web_search:188 | RemoteOK → 19 matching jobs
+2026-06-13 15:28:51 | INFO    | search.web_search:72 | Free search: 10 total results found
+2026-06-13 15:28:51 | ERROR   | agents.pipeline:32 | Search failed: "AgentState" object has no field "search_results_cache"
+2026-06-13 15:28:51 | INFO    | agents.pipeline:38 | ━━━ [2/6] COMPANY RESEARCH ━━━ 10 candidates
+2026-06-13 15:28:51 | INFO    | agents.company_agent:45 | Company research: 10 candidates
+2026-06-13 15:28:59 | INFO    | agents.company_agent:53 | ✓ Remoteok
+2026-06-13 15:29:06 | INFO    | agents.company_agent:53 | ✓ Remoteok
+2026-06-13 15:29:13 | INFO    | agents.company_agent:53 | ✓ Remoteok
+2026-06-13 15:29:20 | INFO    | agents.company_agent:53 | ✓ Remoteok
+2026-06-13 15:29:27 | INFO    | agents.company_agent:53 | ✓ Remoteok
+2026-06-13 15:29:35 | INFO    | agents.company_agent:53 | ✓ Remoteok
+2026-06-13 15:29:42 | INFO    | agents.company_agent:53 | ✓ Remoteok
+2026-06-13 15:29:50 | INFO    | agents.company_agent:53 | ✓ Remoteok
+2026-06-13 15:29:58 | INFO    | agents.company_agent:53 | ✓ Remoteok
+2026-06-13 15:30:05 | INFO    | agents.company_agent:53 | ✓ Remoteok
+2026-06-13 15:30:07 | INFO    | agents.pipeline:52 | ━━━ [3/6] JOB SCRAPING ━━━ 10 companies
+2026-06-13 15:30:07 | INFO    | agents.job_scraper_agent:18 | Scraping: Remoteok
+2026-06-13 15:30:14 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://links.duckduckgo.com/d.js?q=%22Remoteok%22+backend+engineer+jobs+site%3Agreenhouse.io+OR+site%3Alever.co+OR+site%3Aashbyhq.com&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-27299120311673589197608537985563629434&bing_market=wt-WT&ex=-1 202 Ratelimit
+2026-06-13 15:30:16 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://duckduckgo.com/?q=%22Remoteok%22+careers+backend+engineer 202 Ratelimit
+2026-06-13 15:30:24 | INFO    | agents.job_scraper_agent:22 |   → 1 jobs
+2026-06-13 15:30:25 | INFO    | agents.job_scraper_agent:18 | Scraping: Remoteok
+2026-06-13 15:30:32 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://duckduckgo.com/?q=%22Remoteok%22+backend+engineer+jobs+site%3Agreenhouse.io+OR+site%3Alever.co+OR+site%3Aashbyhq.com 202 Ratelimit
+2026-06-13 15:30:34 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://duckduckgo.com/?q=%22Remoteok%22+careers+backend+engineer 202 Ratelimit
+2026-06-13 15:30:41 | INFO    | agents.job_scraper_agent:22 |   → 1 jobs
+2026-06-13 15:30:43 | INFO    | agents.job_scraper_agent:18 | Scraping: Remoteok
+2026-06-13 15:30:50 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://duckduckgo.com/?q=%22Remoteok%22+backend+engineer+jobs+site%3Agreenhouse.io+OR+site%3Alever.co+OR+site%3Aashbyhq.com 202 Ratelimit
+2026-06-13 15:30:52 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://duckduckgo.com/?q=%22Remoteok%22+careers+backend+engineer 202 Ratelimit
+2026-06-13 15:30:59 | INFO    | agents.job_scraper_agent:22 |   → 1 jobs
+2026-06-13 15:31:00 | INFO    | agents.job_scraper_agent:18 | Scraping: Remoteok
+2026-06-13 15:31:07 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://duckduckgo.com/?q=%22Remoteok%22+backend+engineer+jobs+site%3Agreenhouse.io+OR+site%3Alever.co+OR+site%3Aashbyhq.com 202 Ratelimit
+2026-06-13 15:31:09 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://duckduckgo.com/?q=%22Remoteok%22+careers+backend+engineer 202 Ratelimit
+2026-06-13 15:31:17 | INFO    | agents.job_scraper_agent:22 |   → 1 jobs
+2026-06-13 15:31:19 | INFO    | agents.job_scraper_agent:18 | Scraping: Remoteok
+2026-06-13 15:31:26 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://duckduckgo.com/?q=%22Remoteok%22+backend+engineer+jobs+site%3Agreenhouse.io+OR+site%3Alever.co+OR+site%3Aashbyhq.com 202 Ratelimit
+2026-06-13 15:31:28 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://links.duckduckgo.com/d.js?q=%22Remoteok%22+careers+backend+engineer&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-82853007438594540525120842307830509909&bing_market=wt-WT&ex=-1 202 Ratelimit
+2026-06-13 15:31:36 | INFO    | agents.job_scraper_agent:22 |   → 1 jobs
+2026-06-13 15:31:38 | INFO    | agents.job_scraper_agent:18 | Scraping: Remoteok
+2026-06-13 15:31:45 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://links.duckduckgo.com/d.js?q=%22Remoteok%22+backend+engineer+jobs+site%3Agreenhouse.io+OR+site%3Alever.co+OR+site%3Aashbyhq.com&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-27299120311673589197608537985563629434&bing_market=wt-WT&ex=-1 202 Ratelimit
+2026-06-13 15:31:48 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://links.duckduckgo.com/d.js?q=%22Remoteok%22+careers+backend+engineer&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-82853007438594540525120842307830509909&bing_market=wt-WT&ex=-1 202 Ratelimit
+2026-06-13 15:31:56 | INFO    | agents.job_scraper_agent:22 |   → 1 jobs
+2026-06-13 15:31:57 | INFO    | agents.job_scraper_agent:18 | Scraping: Remoteok
+2026-06-13 15:32:05 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://links.duckduckgo.com/d.js?q=%22Remoteok%22+backend+engineer+jobs+site%3Agreenhouse.io+OR+site%3Alever.co+OR+site%3Aashbyhq.com&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-27299120311673589197608537985563629434&bing_market=wt-WT&ex=-1 202 Ratelimit
+2026-06-13 15:32:07 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://links.duckduckgo.com/d.js?q=%22Remoteok%22+careers+backend+engineer&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-82853007438594540525120842307830509909&bing_market=wt-WT&ex=-1 202 Ratelimit
+2026-06-13 15:32:14 | INFO    | agents.job_scraper_agent:22 |   → 1 jobs
+2026-06-13 15:32:15 | INFO    | agents.job_scraper_agent:18 | Scraping: Remoteok
+2026-06-13 15:32:22 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://duckduckgo.com/?q=%22Remoteok%22+backend+engineer+jobs+site%3Agreenhouse.io+OR+site%3Alever.co+OR+site%3Aashbyhq.com 202 Ratelimit
+2026-06-13 15:32:25 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://links.duckduckgo.com/d.js?q=%22Remoteok%22+careers+backend+engineer&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-82853007438594540525120842307830509909&bing_market=wt-WT&ex=-1 202 Ratelimit
+2026-06-13 15:32:34 | INFO    | agents.job_scraper_agent:22 |   → 1 jobs
+2026-06-13 15:32:35 | INFO    | agents.job_scraper_agent:18 | Scraping: Remoteok
+2026-06-13 15:32:43 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://links.duckduckgo.com/d.js?q=%22Remoteok%22+backend+engineer+jobs+site%3Agreenhouse.io+OR+site%3Alever.co+OR+site%3Aashbyhq.com&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-27299120311673589197608537985563629434&bing_market=wt-WT&ex=-1 202 Ratelimit
+2026-06-13 15:32:46 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://links.duckduckgo.com/d.js?q=%22Remoteok%22+careers+backend+engineer&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-82853007438594540525120842307830509909&bing_market=wt-WT&ex=-1 202 Ratelimit
+2026-06-13 15:32:53 | INFO    | agents.job_scraper_agent:22 |   → 1 jobs
+2026-06-13 15:32:55 | INFO    | agents.job_scraper_agent:18 | Scraping: Remoteok
+2026-06-13 15:33:02 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://links.duckduckgo.com/d.js?q=%22Remoteok%22+backend+engineer+jobs+site%3Agreenhouse.io+OR+site%3Alever.co+OR+site%3Aashbyhq.com&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-27299120311673589197608537985563629434&bing_market=wt-WT&ex=-1 202 Ratelimit
+2026-06-13 15:33:05 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://links.duckduckgo.com/d.js?q=%22Remoteok%22+careers+backend+engineer&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-82853007438594540525120842307830509909&bing_market=wt-WT&ex=-1 202 Ratelimit
+2026-06-13 15:33:12 | INFO    | agents.job_scraper_agent:22 |   → 1 jobs
+2026-06-13 15:33:13 | INFO    | agents.job_scraper_agent:29 | Total jobs scraped: 10
+2026-06-13 15:33:14 | INFO    | agents.pipeline:63 | ━━━ [4/6] SCORING ━━━ 10 jobs
+2026-06-13 15:33:14 | INFO    | agents.scoring_agent:52 | Scoring 10 jobs...
+2026-06-13 15:33:20 | INFO    | agents.scoring_agent:80 | Scores: High=10, Mid=0, Low=0
+2026-06-13 15:33:20 | INFO    | agents.pipeline:74 | ━━━ [5/6] OUTREACH GENERATION ━━━ 10 jobs
+2026-06-13 15:33:20 | INFO    | agents.outreach_agent:57 | Generating outreach for 10 jobs...
+2026-06-13 15:33:21 | WARNING | services.llm_service:233 | Could not parse JSON from LLM output: {"subject": "Remoteok ML Engineer", "body": "I'm a senior backend engineer with a passion for AI and LLMs, and I was impressed by Remoteok's innovativ...
+2026-06-13 15:33:21 | WARNING | services.llm_service:233 | Could not parse JSON from LLM output: {"subject": "Remoteok ML Engineer", "body": "I'm a senior backend engineer with a passion for AI and a strong background in Python, FastAPI, and Node....
+2026-06-13 15:33:24 | WARNING | services.llm_service:233 | Could not parse JSON from LLM output: {"subject": "Remoteok ML Engineer", "body": "I'm a senior backend engineer with a passion for AI and machine learning. What caught my attention about ...
+2026-06-13 15:33:24 | WARNING | services.llm_service:233 | Could not parse JSON from LLM output: {"subject": "Remoteok ML Engineer Role", "body": "I'm a senior backend engineer with a passion for AI and machine learning. I came across Remoteok and...
+2026-06-13 15:33:26 | WARNING | services.llm_service:233 | Could not parse JSON from LLM output: {"subject": "Remoteok ML Engineer", "body": "I'm a senior backend engineer with a passion for AI and LLMs, and I was impressed by Remoteok's innovativ...
+2026-06-13 15:33:26 | WARNING | services.llm_service:233 | Could not parse JSON from LLM output: {"subject": "Remoteok ML Engineer", "body": "I'm a senior backend engineer with a passion for AI and a strong background in Python, FastAPI, and Node....
+2026-06-13 15:33:28 | WARNING | services.llm_service:233 | Could not parse JSON from LLM output: {"subject": "Remoteok ML Engineer", "body": "I'm a senior backend engineer with a passion for AI and machine learning. I came across Remoteok and was ...
+2026-06-13 15:33:29 | WARNING | services.llm_service:233 | Could not parse JSON from LLM output: {"subject": "Remoteok ML Engineer", "body": "I'm a senior backend engineer with a passion for AI and a strong background in Python, FastAPI, and Node....
+2026-06-13 15:33:32 | WARNING | services.llm_service:233 | Could not parse JSON from LLM output: {"subject": "Remoteok ML Engineer", "body": "I'm a senior backend engineer with a passion for AI and machine learning. What caught my attention about ...
+2026-06-13 15:33:35 | WARNING | services.llm_service:233 | Could not parse JSON from LLM output: {"subject": "Remoteok ML Engineer", "body": "I'm a senior backend engineer with a passion for AI and LLMs, and I was impressed by Remoteok's innovativ...
+2026-06-13 15:33:37 | INFO    | agents.outreach_agent:79 | Outreach generation complete
+2026-06-13 15:33:37 | INFO    | agents.pipeline:86 | ━━━ [6/6] SAVING TO EXCEL ━━━ 10 jobs
+2026-06-13 15:33:37 | DEBUG   | excel.excel_manager:88 | Duplicate: https://remoteok.com/remote-engineer-jobs
+2026-06-13 15:33:37 | DEBUG   | excel.excel_manager:88 | Duplicate: https://remoteok.com/remote-engineer-jobs
+2026-06-13 15:33:37 | DEBUG   | excel.excel_manager:88 | Duplicate: https://remoteok.com/remote-engineer-jobs
+2026-06-13 15:33:37 | DEBUG   | excel.excel_manager:88 | Duplicate: https://remoteok.com/remote-engineer-jobs
+2026-06-13 15:33:37 | DEBUG   | excel.excel_manager:88 | Duplicate: https://remoteok.com/remote-engineer-jobs
+2026-06-13 15:33:37 | DEBUG   | excel.excel_manager:88 | Duplicate: https://remoteok.com/remote-engineer-jobs
+2026-06-13 15:33:37 | DEBUG   | excel.excel_manager:88 | Duplicate: https://remoteok.com/remote-engineer-jobs
+2026-06-13 15:33:37 | DEBUG   | excel.excel_manager:88 | Duplicate: https://remoteok.com/remote-engineer-jobs
+2026-06-13 15:33:37 | DEBUG   | excel.excel_manager:88 | Duplicate: https://remoteok.com/remote-engineer-jobs
+2026-06-13 15:33:37 | INFO    | excel.excel_manager:107 | Excel: 1 saved, 9 skipped → output\jobs.xlsx
+2026-06-13 15:33:37 | INFO    | agents.pipeline:168 | =======================================================
+2026-06-13 15:33:37 | ERROR   | agents.pipeline:177 | Pipeline crashed: 'AddableValuesDict' object has no attribute 'jobs_saved'
+2026-06-13 15:33:37 | INFO    | scrapers.playwright_scraper:62 | Playwright stopped
+2026-06-13 15:51:15 | INFO    | services.logger:30 | Logger ready -> logs\research.log
+2026-06-13 15:51:16 | INFO    | services.llm_service:53 | ✅ LLM: Groq FREE tier / llama-3.3-70b-versatile
+2026-06-13 15:51:17 | INFO    | agents.pipeline:163 | =======================================================
+2026-06-13 15:51:17 | INFO    | agents.pipeline:164 | AUTONOMOUS JOB RESEARCH AGENT — FREE VERSION
+2026-06-13 15:51:17 | INFO    | agents.pipeline:165 | Query: Find AI startups hiring Backend Engineers
+2026-06-13 15:51:17 | INFO    | agents.pipeline:166 | =======================================================
+2026-06-13 15:51:19 | INFO    | scrapers.playwright_scraper:55 | Playwright browser started
+2026-06-13 15:51:19 | INFO    | agents.pipeline:38 | ━━━ [1/6] SEARCH ━━━ 'Find AI startups hiring Backend Engineers'
+2026-06-13 15:51:19 | INFO    | search.web_search:47 | Free search: 'Find AI startups hiring Backend Engineers'
+2026-06-13 15:51:20 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://links.duckduckgo.com/d.js?q=Find+AI+startups+hiring+Backend+Engineers&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-277266576973986004634998816122371448190&bing_market=wt-WT&ex=-1 202 Ratelimit
+2026-06-13 15:51:22 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://links.duckduckgo.com/d.js?q=Find+AI+startups+hiring+Backend+Engineers+site%3Alinkedin.com%2Fjobs&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-27862503763644405557294024835453687667&bing_market=wt-WT&ex=-1 202 Ratelimit
+2026-06-13 15:51:23 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://links.duckduckgo.com/d.js?q=Find+AI+startups+hiring+Backend+Engineers+site%3Agreenhouse.io+OR+site%3Alever.co&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-119440386715909491682081802676803935439&bing_market=wt-WT&ex=-1 202 Ratelimit
+2026-06-13 15:51:23 | DEBUG   | search.web_search:233 | WeWorkRemotely → 0 jobs
+2026-06-13 15:51:23 | DEBUG   | search.web_search:188 | RemoteOK → 19 matching jobs
+2026-06-13 15:51:23 | INFO    | search.web_search:72 | Free search: 10 total results found
+2026-06-13 15:51:23 | INFO    | agents.pipeline:44 | Search: 10 URLs found
+2026-06-13 15:51:23 | INFO    | agents.pipeline:52 | ━━━ [2/6] COMPANY RESEARCH ━━━ 10 candidates
+2026-06-13 15:51:23 | INFO    | agents.company_agent:45 | Company research: 10 candidates
+2026-06-13 15:51:31 | INFO    | agents.company_agent:53 | ✓ FoodMe Global / Dine Palace
+2026-06-13 15:51:37 | INFO    | agents.company_agent:53 | ✓ FindTutors
+2026-06-13 15:51:43 | INFO    | agents.company_agent:53 | ✓ 360Dialog
+2026-06-13 15:51:49 | INFO    | agents.company_agent:53 | ✓ Unilever
+2026-06-13 15:51:54 | INFO    | agents.company_agent:53 | ✓ CuraSenseAI
+2026-06-13 15:52:01 | INFO    | agents.company_agent:53 | ✓ Wolt
+2026-06-13 15:52:07 | INFO    | agents.company_agent:53 | ✓ 360Dialog
+2026-06-13 15:52:13 | INFO    | agents.company_agent:53 | ✓ 360Dialog
+2026-06-13 15:52:20 | INFO    | agents.company_agent:53 | ✓ Irion
+2026-06-13 15:52:27 | INFO    | agents.company_agent:53 | ✓ Nabu Casa
+2026-06-13 15:52:29 | INFO    | agents.pipeline:66 | ━━━ [3/6] JOB SCRAPING ━━━ 10 companies
+2026-06-13 15:52:29 | INFO    | agents.job_scraper_agent:18 | Scraping: FoodMe Global / Dine Palace
+2026-06-13 15:52:43 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://links.duckduckgo.com/d.js?q=%22FoodMe+Global+%2F+Dine+Palace%22+backend+engineer+jobs+site%3Agreenhouse.io+OR+site%3Alever.co+OR+site%3Aashbyhq.com&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-138169062227167131833524846980251149347&bing_market=wt-WT&ex=-1 202 Ratelimit
+2026-06-13 15:52:46 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://links.duckduckgo.com/d.js?q=%22FoodMe+Global+%2F+Dine+Palace%22+careers+backend+engineer&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-271087758149537292331797133788197590579&bing_market=wt-WT&ex=-1 202 Ratelimit
+2026-06-13 15:52:48 | INFO    | agents.job_scraper_agent:22 |   → 0 jobs
+2026-06-13 15:52:50 | INFO    | agents.job_scraper_agent:18 | Scraping: FindTutors
+2026-06-13 15:53:04 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://links.duckduckgo.com/d.js?q=%22FindTutors%22+backend+engineer+jobs+site%3Agreenhouse.io+OR+site%3Alever.co+OR+site%3Aashbyhq.com&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-152765500199215127813997929264261032778&bing_market=wt-WT&ex=-1 202 Ratelimit
+2026-06-13 15:53:07 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://links.duckduckgo.com/d.js?q=%22FindTutors%22+careers+backend+engineer&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-318628566364097319596252292648858391565&bing_market=wt-WT&ex=-1 202 Ratelimit
+2026-06-13 15:53:09 | INFO    | agents.job_scraper_agent:22 |   → 0 jobs
+2026-06-13 15:53:11 | INFO    | agents.job_scraper_agent:18 | Scraping: 360Dialog
+2026-06-13 15:53:24 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://links.duckduckgo.com/d.js?q=%22360Dialog%22+backend+engineer+jobs+site%3Agreenhouse.io+OR+site%3Alever.co+OR+site%3Aashbyhq.com&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-232559480752231649233085606070275537732&bing_market=wt-WT&ex=-1 202 Ratelimit
+2026-06-13 15:53:26 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://links.duckduckgo.com/d.js?q=%22360Dialog%22+careers+backend+engineer&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-137071216841474889007838103721563341098&bing_market=wt-WT&ex=-1 202 Ratelimit
+2026-06-13 15:53:28 | INFO    | agents.job_scraper_agent:22 |   → 0 jobs
+2026-06-13 15:53:29 | INFO    | agents.job_scraper_agent:18 | Scraping: Unilever
+2026-06-13 15:53:46 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://links.duckduckgo.com/d.js?q=%22Unilever%22+backend+engineer+jobs+site%3Agreenhouse.io+OR+site%3Alever.co+OR+site%3Aashbyhq.com&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-237310528160780966227052736186015250033&bing_market=wt-WT&ex=-1 202 Ratelimit
+2026-06-13 15:53:47 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://duckduckgo.com/?q=%22Unilever%22+careers+backend+engineer 202 Ratelimit
+2026-06-13 15:53:49 | INFO    | agents.job_scraper_agent:22 |   → 0 jobs
+2026-06-13 15:53:51 | INFO    | agents.job_scraper_agent:18 | Scraping: CuraSenseAI
+2026-06-13 15:54:04 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://duckduckgo.com/?q=%22CuraSenseAI%22+backend+engineer+jobs+site%3Agreenhouse.io+OR+site%3Alever.co+OR+site%3Aashbyhq.com 202 Ratelimit
+2026-06-13 15:54:06 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://duckduckgo.com/?q=%22CuraSenseAI%22+careers+backend+engineer 202 Ratelimit
+2026-06-13 15:54:08 | INFO    | agents.job_scraper_agent:22 |   → 0 jobs
+2026-06-13 15:54:09 | INFO    | agents.job_scraper_agent:18 | Scraping: Wolt
+2026-06-13 15:54:40 | INFO    | agents.job_scraper_agent:22 |   → 4 jobs
+2026-06-13 15:54:41 | INFO    | agents.job_scraper_agent:18 | Scraping: 360Dialog
+2026-06-13 15:54:58 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://duckduckgo.com/?q=%22360Dialog%22+backend+engineer+jobs+site%3Agreenhouse.io+OR+site%3Alever.co+OR+site%3Aashbyhq.com 202 Ratelimit
+2026-06-13 15:55:01 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://links.duckduckgo.com/d.js?q=%22360Dialog%22+careers+backend+engineer&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-137071216841474889007838103721563341098&bing_market=wt-WT&ex=-1 202 Ratelimit
+2026-06-13 15:55:08 | WARNING | scrapers.playwright_scraper:103 | Scrape failed for https://jaabz.com/jobs/228159-backend-developer-python-remote: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://jaabz.com/jobs/228159-backend-developer-python-remote
+Call log:
+navigating to "https://jaabz.com/jobs/228159-backend-developer-python-remote", waiting until "domcontentloaded"
+
+2026-06-13 15:55:10 | WARNING | scrapers.playwright_scraper:103 | Scrape failed for https://remotive.com/remote/jobs/software-development/backend-developer-4900404: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://remotive.com/remote/jobs/software-development/backend-developer-4900404
+Call log:
+navigating to "https://remotive.com/remote/jobs/software-development/backend-developer-4900404", waiting until "domcontentloaded"
+
+2026-06-13 15:55:15 | INFO    | agents.job_scraper_agent:22 |   → 2 jobs
+2026-06-13 15:55:16 | INFO    | agents.job_scraper_agent:18 | Scraping: 360Dialog
+2026-06-13 15:55:33 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://links.duckduckgo.com/d.js?q=%22360Dialog%22+backend+engineer+jobs+site%3Agreenhouse.io+OR+site%3Alever.co+OR+site%3Aashbyhq.com&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-232559480752231649233085606070275537732&bing_market=wt-WT&ex=-1 202 Ratelimit
+2026-06-13 15:55:36 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://links.duckduckgo.com/d.js?q=%22360Dialog%22+careers+backend+engineer&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-137071216841474889007838103721563341098&bing_market=wt-WT&ex=-1 202 Ratelimit
+2026-06-13 15:55:38 | INFO    | agents.job_scraper_agent:22 |   → 0 jobs
+2026-06-13 15:55:40 | INFO    | agents.job_scraper_agent:18 | Scraping: Irion
+2026-06-13 15:55:54 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://links.duckduckgo.com/d.js?q=%22Irion%22+backend+engineer+jobs+site%3Agreenhouse.io+OR+site%3Alever.co+OR+site%3Aashbyhq.com&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-269415044977849154579942208318749329832&bing_market=wt-WT&ex=-1 202 Ratelimit
+2026-06-13 15:55:56 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://links.duckduckgo.com/d.js?q=%22Irion%22+careers+backend+engineer&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-218245465823681626712955940309677671861&bing_market=wt-WT&ex=-1 202 Ratelimit
+2026-06-13 15:55:58 | INFO    | agents.job_scraper_agent:22 |   → 0 jobs
+2026-06-13 15:55:59 | INFO    | agents.job_scraper_agent:18 | Scraping: Nabu Casa
+2026-06-13 15:56:00 | WARNING | scrapers.playwright_scraper:103 | Scrape failed for https://nabucasa.com/careers: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://nabucasa.com/careers
+Call log:
+navigating to "https://nabucasa.com/careers", waiting until "domcontentloaded"
+
+2026-06-13 15:56:00 | WARNING | scrapers.playwright_scraper:103 | Scrape failed for https://nabucasa.com/jobs: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://nabucasa.com/jobs
+Call log:
+navigating to "https://nabucasa.com/jobs", waiting until "domcontentloaded"
+
+2026-06-13 15:56:01 | WARNING | scrapers.playwright_scraper:103 | Scrape failed for https://nabucasa.com/join-us: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://nabucasa.com/join-us
+Call log:
+navigating to "https://nabucasa.com/join-us", waiting until "domcontentloaded"
+
+2026-06-13 15:56:02 | WARNING | scrapers.playwright_scraper:103 | Scrape failed for https://nabucasa.com/work-with-us: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://nabucasa.com/work-with-us
+Call log:
+navigating to "https://nabucasa.com/work-with-us", waiting until "domcontentloaded"
+
+2026-06-13 15:56:02 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://duckduckgo.com/?q=%22Nabu+Casa%22+backend+engineer+jobs+site%3Agreenhouse.io+OR+site%3Alever.co+OR+site%3Aashbyhq.com 202 Ratelimit
+2026-06-13 15:56:04 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://duckduckgo.com/?q=%22Nabu+Casa%22+careers+backend+engineer 202 Ratelimit
+2026-06-13 15:56:06 | INFO    | agents.job_scraper_agent:22 |   → 0 jobs
+2026-06-13 15:56:08 | INFO    | agents.job_scraper_agent:29 | Total jobs scraped: 6
+2026-06-13 15:56:08 | INFO    | agents.pipeline:77 | ━━━ [4/6] SCORING ━━━ 6 jobs
+2026-06-13 15:56:08 | INFO    | agents.scoring_agent:52 | Scoring 6 jobs...
+2026-06-13 15:56:11 | INFO    | agents.scoring_agent:80 | Scores: High=2, Mid=2, Low=2
+2026-06-13 15:56:11 | INFO    | agents.pipeline:88 | ━━━ [5/6] OUTREACH GENERATION ━━━ 6 jobs
+2026-06-13 15:56:11 | INFO    | agents.outreach_agent:57 | Generating outreach for 6 jobs...
+2026-06-13 15:56:12 | WARNING | services.llm_service:233 | Could not parse JSON from LLM output: {"subject": "360Dialog Backend Role", "body": "I'm a senior backend engineer with 5+ years of experience, specializing in Python, FastAPI, and AI tech...
+2026-06-13 15:56:12 | WARNING | services.llm_service:233 | Could not parse JSON from LLM output: {"subject": "360Dialog Backend Role", "body": "I'm a senior backend engineer with a passion for AI and automation. I came across 360Dialog and was imp...
+2026-06-13 15:56:14 | WARNING | services.llm_service:233 | Could not parse JSON from LLM output: {"subject": "Wolt Backend Role", "body": "I'm a senior backend engineer with a passion for building scalable systems and exploring AI applications. Wh...
+2026-06-13 15:56:15 | WARNING | services.llm_service:233 | Could not parse JSON from LLM output: {"subject": "Wolt Backend Role", "body": "I'm a senior backend engineer with a passion for building scalable systems and exploring AI applications. Wh...
+2026-06-13 15:56:18 | INFO    | agents.outreach_agent:79 | Outreach generation complete
+2026-06-13 15:56:18 | INFO    | agents.pipeline:100 | ━━━ [6/6] SAVING TO EXCEL ━━━ 6 jobs
+2026-06-13 15:56:18 | INFO    | excel.excel_manager:71 | Loaded 1 existing dedup keys
+2026-06-13 15:56:18 | INFO    | excel.excel_manager:107 | Excel: 6 saved, 0 skipped → output\jobs.xlsx
+2026-06-13 15:56:18 | INFO    | agents.pipeline:185 | =======================================================
+2026-06-13 15:56:18 | INFO    | agents.pipeline:186 | COMPLETE in 300.6s | Saved: 6 | Skipped: 0
+2026-06-13 15:56:18 | INFO    | agents.pipeline:190 | =======================================================
+2026-06-13 15:56:18 | INFO    | scrapers.playwright_scraper:62 | Playwright stopped
+2026-06-13 15:56:41 | INFO    | services.logger:30 | Logger ready -> logs\research.log
+2026-06-13 15:56:42 | INFO    | services.llm_service:53 | ✅ LLM: Groq FREE tier / llama-3.3-70b-versatile
+2026-06-13 15:56:43 | INFO    | agents.pipeline:163 | =======================================================
+2026-06-13 15:56:43 | INFO    | agents.pipeline:164 | AUTONOMOUS JOB RESEARCH AGENT — FREE VERSION
+2026-06-13 15:56:43 | INFO    | agents.pipeline:165 | Query: Find AI startups hiring Backend Engineers
+2026-06-13 15:56:43 | INFO    | agents.pipeline:166 | =======================================================
+2026-06-13 15:56:44 | INFO    | scrapers.playwright_scraper:55 | Playwright browser started
+2026-06-13 15:56:44 | INFO    | agents.pipeline:38 | ━━━ [1/6] SEARCH ━━━ 'Find AI startups hiring Backend Engineers'
+2026-06-13 15:56:44 | INFO    | search.web_search:47 | Free search: 'Find AI startups hiring Backend Engineers'
+2026-06-13 15:56:44 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://duckduckgo.com/?q=Find+AI+startups+hiring+Backend+Engineers 202 Ratelimit
+2026-06-13 15:56:46 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://duckduckgo.com/?q=Find+AI+startups+hiring+Backend+Engineers+site%3Alinkedin.com%2Fjobs 202 Ratelimit
+2026-06-13 15:56:47 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://duckduckgo.com/?q=Find+AI+startups+hiring+Backend+Engineers+site%3Agreenhouse.io+OR+site%3Alever.co 202 Ratelimit
+2026-06-13 15:56:47 | DEBUG   | search.web_search:233 | WeWorkRemotely → 0 jobs
+2026-06-13 15:56:47 | DEBUG   | search.web_search:188 | RemoteOK → 19 matching jobs
+2026-06-13 15:56:48 | INFO    | search.web_search:72 | Free search: 10 total results found
+2026-06-13 15:56:48 | INFO    | agents.pipeline:44 | Search: 10 URLs found
+2026-06-13 15:56:48 | INFO    | agents.pipeline:52 | ━━━ [2/6] COMPANY RESEARCH ━━━ 10 candidates
+2026-06-13 15:56:48 | INFO    | agents.company_agent:45 | Company research: 10 candidates
+2026-06-13 15:56:52 | INFO    | agents.company_agent:53 | ✓ FoodMe Global / Dine Palace
+2026-06-13 15:56:58 | INFO    | agents.company_agent:53 | ✓ FindTutors
+2026-06-13 15:57:03 | INFO    | agents.company_agent:53 | ✓ 360Dialog
+2026-06-13 15:57:09 | INFO    | agents.company_agent:53 | ✓ Unilever
+2026-06-13 15:57:15 | INFO    | agents.company_agent:53 | ✓ CuraSenseAI
+2026-06-13 15:57:21 | INFO    | agents.company_agent:53 | ✓ Wolt
+2026-06-13 15:57:28 | INFO    | agents.company_agent:53 | ✓ 360Dialog
+2026-06-13 15:57:34 | INFO    | agents.company_agent:53 | ✓ 360Dialog
+2026-06-13 15:57:40 | INFO    | agents.company_agent:53 | ✓ Irion
+2026-06-13 15:57:46 | INFO    | agents.company_agent:53 | ✓ Nabu Casa
+2026-06-13 15:57:48 | INFO    | agents.pipeline:66 | ━━━ [3/6] JOB SCRAPING ━━━ 10 companies
+2026-06-13 15:57:48 | INFO    | agents.job_scraper_agent:18 | Scraping: FoodMe Global / Dine Palace
+2026-06-13 15:58:00 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://duckduckgo.com/?q=%22FoodMe+Global+%2F+Dine+Palace%22+backend+engineer+jobs+site%3Agreenhouse.io+OR+site%3Alever.co+OR+site%3Aashbyhq.com 202 Ratelimit
+2026-06-13 15:58:02 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://links.duckduckgo.com/d.js?q=%22FoodMe+Global+%2F+Dine+Palace%22+careers+backend+engineer&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-271087758149537292331797133788197590579&bing_market=wt-WT&ex=-1 202 Ratelimit
+2026-06-13 15:58:04 | INFO    | agents.job_scraper_agent:22 |   → 0 jobs
+2026-06-13 15:58:06 | INFO    | agents.job_scraper_agent:18 | Scraping: FindTutors
+2026-06-13 15:58:17 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://links.duckduckgo.com/d.js?q=%22FindTutors%22+backend+engineer+jobs+site%3Agreenhouse.io+OR+site%3Alever.co+OR+site%3Aashbyhq.com&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-152765500199215127813997929264261032778&bing_market=wt-WT&ex=-1 202 Ratelimit
+2026-06-13 15:58:20 | DEBUG   | search.web_search:111 | DDG library failed, falling back to HTML: https://links.duckduckgo.com/d.js?q=%22FindTutors%22+careers+backend+engineer&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-318628566364097319596252292648858391565&bing_market=wt-WT&ex=-1 202 Ratelimit
+2026-06-13 15:58:22 | INFO    | agents.job_scraper_agent:22 |   → 0 jobs
+2026-06-13 15:58:23 | INFO    | agents.job_scraper_agent:18 | Scraping: 360Dialog
+2026-06-13 16:24:56 | INFO    | services.logger:30 | Logger ready -> logs\research.log
+2026-06-13 16:24:56 | INFO    | services.llm_service:53 | ✅ LLM: Groq FREE tier / llama-3.3-70b-versatile
+2026-06-13 16:25:00 | INFO    | agents.pipeline:163 | =======================================================
+2026-06-13 16:25:00 | INFO    | agents.pipeline:164 | AUTONOMOUS JOB RESEARCH AGENT — FREE VERSION
+2026-06-13 16:25:00 | INFO    | agents.pipeline:165 | Query: Find AI startups hiring Backend Engineers
+2026-06-13 16:25:00 | INFO    | agents.pipeline:166 | =======================================================
+2026-06-13 16:25:20 | INFO    | scrapers.playwright_scraper:55 | Playwright browser started
+2026-06-13 16:25:20 | INFO    | agents.pipeline:38 | ━━━ [1/6] SEARCH ━━━ 'Find AI startups hiring Backend Engineers'
+2026-06-13 16:25:20 | INFO    | search.web_search:150 | Free search: 'Find AI startups hiring Backend Engineers'
+2026-06-13 16:25:20 | INFO    | search.web_search:109 | Skipping 3 already-seen domains from Excel
+2026-06-13 16:25:20 | DEBUG   | search.web_search:143 | Queries this run: ['Find AI startups hiring Backend Engineers', 'YC API engineer engineer openings', 'startup API engineer Python FastAPI team', 'join team API engineer Python FastAPI startup', 'API engineer jobs YC startup', 'backend engineer python YC site:greenhouse.io', 'Find AI startups hiring Backend Engineers 2026']
+2026-06-13 16:25:22 | DEBUG   | search.web_search:232 | DDG library error: https://links.duckduckgo.com/d.js?q=Find+AI+startups+hiring+Backend+Engineers&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-277266294287902087331563636725660651374&bing_market=wt-WT&ex=-1 202 Ratelimit, trying HTML fallback
+2026-06-13 16:25:23 | DEBUG   | search.web_search:232 | DDG library error: https://links.duckduckgo.com/d.js?q=YC+API+engineer+engineer+openings&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-242641032957168343113859204522700593016&bing_market=wt-WT&ex=-1 202 Ratelimit, trying HTML fallback
+2026-06-13 16:25:24 | DEBUG   | search.web_search:232 | DDG library error: https://links.duckduckgo.com/d.js?q=startup+API+engineer+Python+FastAPI+team&kl=wt-wt&l=wt-wt&p=&s=0&df=&vqd=4-289665188740211965301975495472248251489&bing_market=wt-WT&ex=-1 202 Ratelimit, trying HTML fallback
+2026-06-13 16:25:25 | DEBUG   | search.web_search:317 | WeWorkRemotely → 0 jobs
+2026-06-13 16:25:25 | DEBUG   | search.web_search:287 | RemoteOK → 19 matching jobs
+2026-06-13 16:25:26 | DEBUG   | search.web_search:186 | Skipping already-researched domain: remoteok.com
+2026-06-13 16:25:26 | DEBUG   | search.web_search:186 | Skipping already-researched domain: remoteok.com
+2026-06-13 16:25:26 | DEBUG   | search.web_search:186 | Skipping already-researched domain: remoteok.com
+2026-06-13 16:25:26 | DEBUG   | search.web_search:186 | Skipping already-researched domain: remoteok.com
+2026-06-13 16:25:26 | DEBUG   | search.web_search:186 | Skipping already-researched domain: remoteok.com
+2026-06-13 16:25:26 | DEBUG   | search.web_search:186 | Skipping already-researched domain: remoteok.com
+2026-06-13 16:25:26 | DEBUG   | search.web_search:186 | Skipping already-researched domain: remoteok.com
+2026-06-13 16:25:26 | DEBUG   | search.web_search:186 | Skipping already-researched domain: remoteok.com
+2026-06-13 16:25:26 | DEBUG   | search.web_search:186 | Skipping already-researched domain: remoteok.com
+2026-06-13 16:25:26 | DEBUG   | search.web_search:186 | Skipping already-researched domain: remoteok.com
+2026-06-13 16:25:26 | INFO    | search.web_search:191 | Free search: 8 fresh results (skipped already-seen)
+2026-06-13 16:25:26 | INFO    | agents.pipeline:44 | Search: 8 URLs found
+2026-06-13 16:25:26 | INFO    | agents.pipeline:52 | ━━━ [2/6] COMPANY RESEARCH ━━━ 8 candidates
+2026-06-13 16:25:26 | INFO    | agents.company_agent:45 | Company research: 8 candidates
+2026-06-13 16:25:26 | INFO    | agents.company_agent:53 |   [1/8] Researching: https://upstaff.com/hire/fastapi/
+2026-06-13 16:25:35 | INFO    | agents.company_agent:59 |   ✓ Upstaff | AI=False | Remote=True | Careers=no
+2026-06-13 16:25:36 | INFO    | agents.company_agent:53 |   [2/8] Researching: https://www.linkedin.com/company/fastapi
+2026-06-13 16:25:40 | INFO    | agents.company_agent:59 |   ✓ FastAPI | AI=False | Remote=True | Careers=no
+2026-06-13 16:25:41 | INFO    | agents.company_agent:53 |   [3/8] Researching: https://startup.jobs/backend-engineer-python-fastapi-weekday
+2026-06-13 16:25:45 | INFO    | agents.company_agent:59 |   ✓ Weekday AI | AI=True | Remote=False | Careers=no
+2026-06-13 16:25:46 | INFO    | agents.company_agent:53 |   [4/8] Researching: https://fastapi.tiangolo.com/
+2026-06-13 16:25:51 | INFO    | agents.company_agent:59 |   ✓ FastAPI | AI=False | Remote=True | Careers=no
+2026-06-13 16:25:52 | INFO    | agents.company_agent:53 |   [5/8] Researching: https://www.zestminds.com/blog/fastapi-development-services-
+2026-06-13 16:25:53 | WARNING | scrapers.playwright_scraper:103 | Scrape failed for https://www.zestminds.com/blog/fastapi-development-services-build-scalable-python-apis/: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.zestminds.com/blog/fastapi-development-services-build-scalable-python-apis/
+Call log:
+navigating to "https://www.zestminds.com/blog/fastapi-development-services-build-scalable-python-apis/", waiting until "domcontentloaded"
+
+2026-06-13 16:25:53 | INFO    | agents.company_agent:59 |   ✓ ZestMinds | AI=True | Remote=False | Careers=no
+2026-06-13 16:25:54 | INFO    | agents.company_agent:53 |   [6/8] Researching: https://www.upwork.com/services/product/development-it-a-fas
+2026-06-13 16:25:57 | INFO    | agents.company_agent:59 |   ✓ A FastAPI backend built for your AI application | AI=True | Remote=True | Careers=no
+2026-06-13 16:25:58 | INFO    | agents.company_agent:53 |   [7/8] Researching: https://realpython.com/get-started-with-fastapi/
+2026-06-13 16:26:03 | INFO    | agents.company_agent:59 |   ✓ FastAPI | AI=False | Remote=False | Careers=no
+2026-06-13 16:26:04 | INFO    | agents.company_agent:53 |   [8/8] Researching: https://arc.dev/hire-developers/fastapi
+2026-06-13 16:26:09 | INFO    | agents.company_agent:59 |   ✓ Arc | AI=True | Remote=True | Careers=no
+2026-06-13 16:26:10 | INFO    | agents.company_agent:79 | Company research done: 8 companies found
+2026-06-13 16:26:10 | INFO    | agents.pipeline:66 | ━━━ [3/6] JOB SCRAPING ━━━ 8 companies
+2026-06-13 16:26:10 | INFO    | agents.job_scraper_agent:18 | Scraping: Upstaff
+2026-06-13 16:26:35 | INFO    | agents.job_scraper_agent:22 |   → 5 jobs
+2026-06-13 16:26:36 | INFO    | agents.job_scraper_agent:18 | Scraping: FastAPI
+2026-06-13 16:27:03 | INFO    | scrapers.playwright_scraper:62 | Playwright stopped
